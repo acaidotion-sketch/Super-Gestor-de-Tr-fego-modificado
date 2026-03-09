@@ -1,0 +1,22 @@
+INSTRUÇÕES
+
+1. Extraia este arquivo.
+2. Copie a pasta chamada "public".
+3. Cole dentro do seu projeto (onde está o package.json).
+
+Estrutura final:
+
+seu-projeto
+ ├ api
+ ├ routes
+ ├ services
+ ├ public
+ │   └ index.html
+ ├ package.json
+ └ vercel.json
+
+4. Faça push novamente para o GitHub.
+5. A Vercel fará o deploy automático.
+
+Depois acesse:
+https://seu-projeto.vercel.app
